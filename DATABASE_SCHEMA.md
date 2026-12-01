@@ -1,0 +1,4 @@
+# Local backend schema
+users: id primary key; name, unique email, optional verification time, hashed password, remember token, unique optional SHA-256 bearer digest, timestamps.
+sessions: id primary key, nullable indexed user_id, IP, agent, payload, indexed last_activity.
+learner_snapshots: id primary key, unique owner_key (string form of authenticated user ID), payload JSON text, timestamps. Payload length capped at 256 KiB in handler. One snapshot per owner. Token rotation preserves user ID. Concurrent first writes may yield unique constraint errors; transactional upsert, revision history, foreign keys, and granular progress tables remain future work. Local backend SQLite only. API: GET and POST /api/snapshot (bearer token); POST body {"payload":"<JSON object as string>"}. Do not store secrets in snapshots.

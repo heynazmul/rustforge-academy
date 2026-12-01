@@ -1,0 +1,8 @@
+{
+  "name": "forgeops-demo",
+  "owner": "platform-team",
+  "lifecycle": "experimental",
+  "healthPath": "/",
+  "ciRequired": true,
+  "runbook": "RUNBOOK.md"
+}

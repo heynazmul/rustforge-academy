@@ -1,2 +1,9 @@
-# rustforge-academy
-Project-based Rust and Laravel Rust learning academy, from CLI fundamentals to Platform Engineering.
+# RustForge Academy V4
+Open index.html through a local HTTP server, or use https://rustforge-academy.vercel.app. For offline local serving: python3 -m http.server 8080. Monaco and Google fonts need network; fallback works without them.
+## Local trusted exercises
+Export a project ZIP. For the standalone Rust exercises, it includes main-with-tests.rs. From this workspace, run python3 runner/rustforge_runner.py --file /path/to/main-with-tests.rs --report result.json, then import the report in the app. Requires rustc installed. Framework exercises must use their actual version-matched project and cargo tests. No server-side code execution.
+## Candidate local backend
+Install Rust/toolchain and native build prerequisites from https://laravel.com/rust/docs/installation. cd backend; copy .env.example to .env; run cargo check, cargo test, cargo run -- key:generate, cargo run -- migrate, cargo run -- api:token learner@example.com, cargo run -- serve. Review generated lockfile and test before deploying. On Windows use Copy-Item. For Compose, create backend/.env, generate an app key locally, review Dockerfile and run docker compose up --build; migrate via docker compose exec backend cargo run -- migrate. The backend is not compiler verified. API is local-only; see STATUS.md and THREAT_MODEL.md. Reference patterns were studied from MrPunyapal/basic-crud-rust, MIT, revision c29b14137472d7b712656cb000eb372be5be8a21. See https://github.com/MrPunyapal/basic-crud-rust/blob/c29b14137472d7b712656cb000eb372be5be8a21/LICENSE.md.
+
+## V5 fast learning
+Each projects/NN-slug/ directory is a real dependency-free Cargo domain kata (implement src/lib.rs, run cargo test). reference/solution.rs is separate. Copy it into src/lib.rs to verify reference solutions locally. Optional laravel-overlay is a scaffold adaptation, not a complete independent Laravel application. Use `python3 runner/rustforge_runner.py --project projects/03-cli-calculator --report result.json`. Browser assertions are output-prediction checks, not compiler execution. The 152 micro-lessons and comparisons are in curriculum.js and each project LESSONS.md.
