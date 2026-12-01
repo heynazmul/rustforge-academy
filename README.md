@@ -7,3 +7,6 @@ Install Rust/toolchain and native build prerequisites from https://laravel.com/r
 
 ## V5 fast learning
 Each projects/NN-slug/ directory is a real dependency-free Cargo domain kata (implement src/lib.rs, run cargo test). reference/solution.rs is separate. Copy it into src/lib.rs to verify reference solutions locally. Optional laravel-overlay is a scaffold adaptation, not a complete independent Laravel application. Use `python3 runner/rustforge_runner.py --project projects/03-cli-calculator --report result.json`. Browser assertions are output-prediction checks, not compiler execution. The 152 micro-lessons and comparisons are in curriculum.js and each project LESSONS.md.
+
+## V6
+Run `node tests/v6-regression.cjs` from repository root. Optional hint lock unlocks on local run/test report import or manual override. Feynman reflection saves locally after 60 seconds.

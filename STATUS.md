@@ -3,3 +3,6 @@ Implemented static workspace: multi-file editor, tabs, file CRUD, Monaco loader 
 
 ## V5 fast-learning release
 38 domain kata starter projects, 152 bilingual micro-lessons, 120 Rust integration assertions, 21 Laravel integration overlays, eight-question placement assessment, browser prediction assertions, retained existing IDs and saved workspaces. Domain code, overlays and infra manifests are authored but not compiled or applied here. Browser prediction assertions compare expected text, not Rust execution. Full SaaS/IDP applications remain guided projects, not completed deployments. Verified simulated DOM renders: 191; interaction checks: 82. Rust compiler, full browser E2E, Monaco CDN, provider and backend remain unverified.
+
+## V6
+Targeted hint, bookmark and mentor updates; source-only diff; bilingual hero, tracks, stats, nine visual labs and mentor settings; bounded lab steps; optional hint lock and 60-second Feynman reflection. Hint unlock uses imported local report or manual override; no compiler verification. Some legacy curriculum and quiz labels remain English. Verified: {"checks":484,"projectTabRenders":382,"labTransitions":46,"mode":"simulated DOM; provider mocked; Monaco CDN not loaded"}. Real browser E2E and external provider remain unverified.
