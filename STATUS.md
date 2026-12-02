@@ -6,3 +6,6 @@ Implemented static workspace: multi-file editor, tabs, file CRUD, Monaco loader 
 
 ## V6
 Targeted hint, bookmark and mentor updates; source-only diff; bilingual hero, tracks, stats, nine visual labs and mentor settings; bounded lab steps; optional hint lock and 60-second Feynman reflection. Hint unlock uses imported local report or manual override; no compiler verification. Some legacy curriculum and quiz labels remain English. Verified: {"checks":484,"projectTabRenders":382,"labTransitions":46,"mode":"simulated DOM; provider mocked; Monaco CDN not loaded"}. Real browser E2E and external provider remain unverified.
+
+## Starter-kit workshop
+Added two eight-milestone paths based on the official React kit at 83ece10746326977b546ec6a5320dcc3fac4e960. Vue is a guided adaptation, not a separate verified upstream starter. 40 simulated checks passed. No compiled Rust/Vue build or real browser E2E claimed; database-backed CRUD is learner work.

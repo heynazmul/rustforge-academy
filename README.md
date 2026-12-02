@@ -10,3 +10,6 @@ Each projects/NN-slug/ directory is a real dependency-free Cargo domain kata (im
 
 ## V6
 Run `node tests/v6-regression.cjs` from repository root. Optional hint lock unlocks on local run/test report import or manual override. Feynman reflection saves locally after 60 seconds.
+
+## Starter-kit workshop
+Visit `/starter-kits.html`. Two eight-step tracks build TaskFlow: verified React kit and Vue migration guide. Teaching components and full guide are in `tutorials/starter-kits/`. Existing project IDs unchanged.
