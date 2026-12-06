@@ -18,5 +18,12 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/downloads/rustforge-workspace.zip",
+      "destination": "https://github.com/heynazmul/rustforge-academy/archive/refs/heads/main.zip",
+      "permanent": false
+    }
   ]
 }
