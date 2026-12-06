@@ -1,10 +1,15 @@
-(() => {
+(async () => {
 "use strict";
 const original=globalThis.RF_PLAN, lessons=globalThis.RUSTFORGE_ZERO;
 const keyLang="rustforge-zero-language", query=new URLSearchParams(location.search).get("lang");
 let stored;
 try{stored=localStorage.getItem(keyLang);}catch{}
-const lang=query==="en"||query==="bn"?query:stored==="en"?"en":"bn";
+let lang=query==="en"||query==="bn"?query:stored==="en"?"en":"bn";
+let languageLoadFailed=false;
+if(lang==="en"){
+  try { await Promise.all([import("./en.js"),import("../zero/en.js")]); }
+  catch { lang="bn";languageLoadFailed=true; }
+}
 const tr=(bn,en)=>lang==="en"?en:bn;
 const en=globalThis.RF_PLAN_EN;
 const data=lang==="en"&&en?{
@@ -14,10 +19,41 @@ const data=lang==="en"&&en?{
 }:original;
 const lessonTitle=x=>lang==="en"?(globalThis.RF_EN?.[x.id]?.title??x.title):x.title;
 document.documentElement.lang=lang;
-if(lang==="en"){document.title="Study plan · RustForge Academy";for(const n of document.querySelectorAll("[data-en]"))n.textContent=n.dataset.en;}
+const langControls=document.createElement("div");
+langControls.className="course-language";
+langControls.setAttribute("role","group");
+langControls.setAttribute("aria-label",tr("প্ল্যানারের ভাষা","Study plan language"));
+for(const [value,label] of [["bn","বাংলা"],["en","English"]]){
+  const button=document.createElement("button");
+  button.type="button";button.dataset.lang=value;button.lang=value;button.textContent=label;
+  langControls.append(button);
+}
+document.querySelector(".top").append(langControls);
+if(languageLoadFailed){
+  const notice=document.createElement("p");
+  notice.setAttribute("role","status");
+  notice.textContent="English text couldn't load. Refresh or continue in বাংলা.";
+  document.getElementById("main").prepend(notice);
+}
+if(lang==="en"){
+  document.title="Study plan · RustForge Academy";
+  const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{
+    acceptNode:n=>n.parentElement.closest("script,style,pre,code,[data-lang]")?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT
+  });
+  for(let n=walker.nextNode();n;n=walker.nextNode()){
+    const value=n.nodeValue.trim(), replacement=en?.staticCopy?.[value];
+    if(typeof replacement==="string")n.nodeValue=n.nodeValue.replace(value,replacement);
+  }
+}
+const method=document.createElement("li");
+const methodTitle=document.createElement("strong");
+methodTitle.textContent=tr("আগে তত্ত্বটা বুঝে নাও।","Start with the concept.");
+method.append(methodTitle);
+method.append(tr(" কী, কেন, ভেতরে কী হয়। আটকে গেলে পাঠের পাশে দেওয়া নির্দিষ্ট official docs অংশটা পড়ো।"," Explain what it is, why it matters, and what happens. If you get stuck, read the relevant section linked from the lesson."));
+document.querySelector(".methods").prepend(method);
 for(const b of document.querySelectorAll("[data-lang]")){
   b.setAttribute("aria-pressed",String(b.dataset.lang===lang));
-  b.onclick=()=>{if(b.dataset.lang===lang)return;try{localStorage.setItem(keyLang,b.dataset.lang);}catch{}const u=new URL(location.href);u.searchParams.set("lang",b.dataset.lang);location.assign(u);};
+  b.onclick=()=>{if(b.dataset.lang===lang&&!languageLoadFailed)return;try{localStorage.setItem(keyLang,b.dataset.lang);}catch{}const u=new URL(location.href);u.searchParams.set("lang",b.dataset.lang);location.assign(u);};
 }
 const byId=Object.fromEntries(lessons.map(l=>[l.id,l]));
 const src=Object.fromEntries(data.resources.map(r=>[r.id,r]));
@@ -92,6 +128,6 @@ $("export").addEventListener("click",()=>{
   const a=document.createElement("a");a.href=url;a.download="rustforge-study-notes.txt";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
 });
 document.querySelector(".workshop").href=href("first-program");
-$("plan-sources").href=tr("../zero/sources.html","../zero/sources-en.html");
+document.querySelector("footer a").href=tr("../zero/sources.html","../zero/sources-en.html");
 recommend();showResources();
 })();

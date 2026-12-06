@@ -16,9 +16,9 @@ for(const b of course){
 }
 assert.equal(RF_PLAN_EN.weeks.length,RF_PLAN.weeks.length);
 assert.deepEqual(Object.keys(RF_PLAN_EN.resources),RF_PLAN.resources.map(r=>r.id));
-for(const page of ["zero/index.html","plan/index.html"]){
- const h=fs.readFileSync(path.join(__dirname,"..",page),"utf8");
- assert(h.includes('data-lang="bn"')&&h.includes('data-lang="en"'),page);
- assert(h.indexOf('src="./en.js"')<h.indexOf('src="./app.js"'),page);
-}
+const lessonEntry=fs.readFileSync(path.join(__dirname,"../zero/index.html"),"utf8");
+assert(lessonEntry.includes('data-lang="bn"')&&lessonEntry.includes('data-lang="en"'));
+assert(lessonEntry.indexOf('src="./en.js"')<lessonEntry.indexOf('src="./app.js"'));
+const plannerScript=fs.readFileSync(path.join(__dirname,"../plan/app.js"),"utf8");
+assert(plannerScript.includes('import("./en.js")')&&plannerScript.includes('import("../zero/en.js")'));
 console.log("27 bilingual lessons and all planner stages/resources have matching translation data.");
