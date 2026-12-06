@@ -6,3 +6,13 @@
 .careershortcut{display:block;font-size:.89rem;margin:4px 8px;color:var(--brand-dark)}
 
 .lesson-plan-link{display:block;width:fit-content;font-size:.9rem;margin-top:7px;color:var(--brand-dark)}
+
+
+/* Follow a worked example with one active prediction, then practice. */
+.prediction{background:var(--rail);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:0 0 21px}
+.prediction h2{font-size:1.18rem;margin:0 0 6px}.prediction p{margin:0 0 8px}.prediction fieldset{border:0;margin:0 0 10px;padding:0}.prediction legend{font-size:.96rem;font-weight:600}
+.guess-options{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:6px}.guess-options label{display:inline-flex;align-items:center;gap:5px;min-height:38px;padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:var(--paper);font-size:.92rem;cursor:pointer}
+.guess-options input{accent-color:var(--brand-dark);flex:none}.guess-options label:has(:checked){background:var(--brand-light);border-color:#b88366}
+.prediction output{display:block;margin-top:6px;line-height:1.45;font-size:.94rem;color:#365a3b}.prediction output[data-state=retry]{color:var(--brand-dark)}.prediction output:empty{display:none}
+.guided-steps{margin:7px 0 11px;padding-inline-start:25px;color:var(--dim)}.guided-steps li{padding-inline-start:2px;margin-bottom:4px}
+@media(max-width:645px){.guess-options label{min-height:42px}.prediction{padding:12px}}

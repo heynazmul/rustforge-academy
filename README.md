@@ -24,3 +24,7 @@ Verify lesson reference solutions and exercise starter behavior with `node tests
 Open `/plan/index.html` to pick a short session, resume from the first unfinished lesson, revisit due recall, or filter the 21 official references. Notes and pace are local to the browser and notes can be downloaded. The eight-stage path links every existing lesson and lists practical evidence for each stage.
 
 `kits/platform-starter` is a dependency-free, loopback-only-by-default Rust teaching service. Run `cargo test --locked` there. Compare `/healthz` and `/readyz` with `READY=0`. This is not the full Laravel TaskFlow application or a production HTTP server. The download contains the source and setup guide only.
+
+### Guided practice in Bengali
+
+All 27 lessons pair an everyday worked example with a short prediction, immediate feedback, three scaffolded practice steps, and the original recall quiz. The prediction is optional and saved in the same browser; Run/Check and existing course completion rules are unchanged. Run `node tests/guided-coach.cjs` to verify lesson coverage.
