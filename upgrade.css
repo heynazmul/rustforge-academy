@@ -15,3 +15,5 @@ body{font-family:Inter,"Hind Siliguri",system-ui,sans-serif}pre,code,.code,.rf-m
 .rf-zero-entry a{display:inline-block;color:#392116;background:#ffc09a;border:1px solid #ffc09a;padding:9px 15px;border-radius:7px;text-decoration:none;font-weight:700}.rf-zero-entry a:focus-visible{outline:2px solid #fff0e4;outline-offset:4px}
 .rf-zero-sample{margin:0;background:#241e1b;border:1px solid #805b45;border-radius:8px;box-shadow:0 13px 28px #170f0b70;color:#f9eade;overflow:hidden;padding:0}.rf-zero-sample figcaption{font:700 11px/1.4 ui-monospace,monospace;color:#f5bd9a;padding:8px 12px;border-bottom:1px solid #694b3a}.rf-zero-sample pre{font:13px/1.65 ui-monospace,monospace;padding:12px;margin:0;color:#f9eade;white-space:pre-wrap;background:transparent;border:0}.rf-zero-sample samp{display:block;font:12px/1.4 ui-monospace,monospace;padding:0 12px 12px;color:#bdecc5}
 @media(max-width:780px){.rf-zero-entry{grid-template-columns:1fr;gap:17px}.rf-zero-entry h1{max-width:15ch}.rf-zero-sample{max-width:440px}}
+
+.rf-zero-entry a.rf-zero-plan{background:transparent;border-color:#a57861;color:#fff0e4;margin:5px 0}.rf-zero-entry a.rf-zero-plan:hover{background:#4d352a}

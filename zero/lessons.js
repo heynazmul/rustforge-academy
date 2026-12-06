@@ -755,7 +755,7 @@ globalThis.RUSTFORGE_ZERO = [
       ],
       1
     ],
-    "docs": "https://docs.docker.com/get-started/docker-concepts/running-containers/publishing-ports/"
+    "docs": "https://docs.docker.com/engine/network/port-publishing/"
   },
   {
     "id": "ci",

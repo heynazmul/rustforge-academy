@@ -4,3 +4,5 @@
 @media(max-width:645px){.top{min-height:58px;gap:9px}.division,.track{display:none}.workshop{font-size:.84rem}.shell{display:block}.aside-title{padding:0 0 7px}.aside-title h2{font-size:1.12rem;margin:0}aside{border-right:0;border-bottom:1px solid var(--line);padding:10px 16px}.aside-title progress{max-width:290px;margin:4px 0 7px}#resume{min-height:33px}#mobile-outline summary{display:list-item;font-size:.9rem}#outline{max-height:42vh;overflow:auto}.intro{margin-bottom:20px;padding-bottom:17px}.intro h1{font-size:2.43rem}.read h2,.closure h2{font-size:1.25rem}main{padding:22px 16px}.lab-actions button{padding:8px 9px}.lab-foot{font-size:.8rem}textarea{min-height:185px}}
 
 .careershortcut{display:block;font-size:.89rem;margin:4px 8px;color:var(--brand-dark)}
+
+.lesson-plan-link{display:block;width:fit-content;font-size:.9rem;margin-top:7px;color:var(--brand-dark)}

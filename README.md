@@ -18,3 +18,9 @@ Visit `/starter-kits.html`. Two eight-step tracks build TaskFlow: verified React
 Visit `/zero/index.html` for the 27-lesson Bangla-first beginner track. It adds browser Rust exercises, explicit Rust Playground execution, hints, recall, local progress/review and 12 local checkpoints across HTTP, Laravel Rust and platform engineering. Existing workshop and project IDs are unchanged. In-browser exercises need an internet connection to the Rust Playground. No custom online compiler or cloud database is involved. Never paste secrets into the editor.
 
 Verify lesson reference solutions and exercise starter behavior with `node tests/zero-curriculum.cjs` (requires stable rustc on PATH). The docs-only HTTP/Laravel labs are self-checked on the learner's computer; a verified Rust exercise does not prove the Laravel workshop builds.
+
+## Study planner and platform practice kit
+
+Open `/plan/index.html` to pick a short session, resume from the first unfinished lesson, revisit due recall, or filter the 21 official references. Notes and pace are local to the browser and notes can be downloaded. The eight-stage path links every existing lesson and lists practical evidence for each stage.
+
+`kits/platform-starter` is a dependency-free, loopback-only-by-default Rust teaching service. Run `cargo test --locked` there. Compare `/healthz` and `/readyz` with `READY=0`. This is not the full Laravel TaskFlow application or a production HTTP server. The download contains the source and setup guide only.
