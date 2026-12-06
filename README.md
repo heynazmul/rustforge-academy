@@ -13,3 +13,8 @@ Run `node tests/v6-regression.cjs` from repository root. Optional hint lock unlo
 
 ## Starter-kit workshop
 Visit `/starter-kits.html`. Two eight-step tracks build TaskFlow: verified React kit and Vue migration guide. Teaching components and full guide are in `tutorials/starter-kits/`. Existing project IDs unchanged.
+
+## Start from Zero
+Visit `/zero/index.html` for the 20-lesson Bangla-first beginner track. It adds browser Rust exercises, explicit Rust Playground execution, hints, recall, local progress/review and five HTTP/Laravel/backend checkpoints. Existing workshop and project IDs are unchanged. In-browser exercises need an internet connection to the Rust Playground. No custom online compiler or cloud database is involved. Never paste secrets into the editor.
+
+Verify lesson reference solutions and exercise starter behavior with `node tests/zero-curriculum.cjs` (requires stable rustc on PATH). The docs-only HTTP/Laravel labs are self-checked on the learner's computer; a verified Rust exercise does not prove the Laravel workshop builds.
