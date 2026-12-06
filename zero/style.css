@@ -16,3 +16,16 @@
 .prediction output{display:block;margin-top:6px;line-height:1.45;font-size:.94rem;color:#365a3b}.prediction output[data-state=retry]{color:var(--brand-dark)}.prediction output:empty{display:none}
 .guided-steps{margin:7px 0 11px;padding-inline-start:25px;color:var(--dim)}.guided-steps li{padding-inline-start:2px;margin-bottom:4px}
 @media(max-width:645px){.guess-options label{min-height:42px}.prediction{padding:12px}}
+
+.theory{padding-bottom:16px;margin-bottom:19px;border-bottom:1px solid var(--line)}
+.theory h2{margin-bottom:7px}.theory p{margin-bottom:9px}.theory-detail>summary{font-size:.95rem;width:fit-content}
+.theory-detail[open]>summary{margin-bottom:8px}
+.theory-detail code,.theory>p code{background:#f0e6da;border-radius:4px;padding:0 4px;color:#643120;overflow-wrap:anywhere}
+.theory-source{margin:12px 0 0;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--dim)}
+.theory-source strong,.theory-source a{display:block}.theory-source strong{font-size:.86rem}.theory-source a{width:fit-content;font-weight:700;font-size:.95rem}
+.theory-source p{font-size:.92rem;margin:2px 0 0}
+
+.course-language{display:flex;gap:2px;padding:3px;background:var(--rail);border:1px solid var(--line);border-radius:8px}
+.course-language button{min-height:33px;padding:5px 8px;border:0;background:transparent;font-size:.83rem;white-space:nowrap}
+.course-language button[aria-pressed=true]{background:var(--brand-dark);color:var(--paper)}
+@media(max-width:645px){.course-language{margin-left:auto}.top:has(.course-language) .workshop{font-size:.72rem;margin-left:auto;text-align:right}.course-language button{padding-inline:6px}}

@@ -28,3 +28,13 @@ Open `/plan/index.html` to pick a short session, resume from the first unfinishe
 ### Guided practice in Bengali
 
 All 27 lessons pair an everyday worked example with a short prediction, immediate feedback, three scaffolded practice steps, and the original recall quiz. The prediction is optional and saved in the same browser; Run/Check and existing course completion rules are unchanged. Run `node tests/guided-coach.cjs` to verify lesson coverage.
+
+### Theory and primary references
+
+Each lesson has a concise Bengali explanation, an expandable “how it works / common mistake” note, and a primary reference with the part worth reading. Work in order: read the concept, predict the example, change one thing, check the result, then recall. Run `node tests/theory-sources.cjs` to verify coverage and source URLs.
+
+On Vercel, the Workspace ZIP link redirects to the public repository’s current source archive. This keeps the legacy classroom download working on Git-triggered deployments. The separate Platform Starter ZIP remains a bundled download.
+
+### Bengali and English editions
+
+Use the language switch on the lesson and study-plan pages. Either edition can be opened with `?lang=bn` or `?lang=en`, before any lesson hash. The selected language is remembered on this browser. Both editions share the same lesson IDs, Rust code, expected output, quiz keys, notes, predictions, and progress. The legacy workshops are unchanged. Verify full translation coverage with `node tests/bilingual-course.cjs`.
