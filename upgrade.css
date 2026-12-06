@@ -6,3 +6,12 @@ body{font-family:Inter,"Hind Siliguri",system-ui,sans-serif}pre,code,.code,.rf-m
 .rf-lesson{border:1px solid var(--line);border-radius:8px;padding:12px}.rf-lesson summary{cursor:pointer}.rf-compare{display:grid;grid-template-columns:1fr 1fr;gap:12px}.rf-compare>div{min-width:0}.rf-compare pre{white-space:pre-wrap;overflow-wrap:anywhere}.rf-label pre{margin:6px 0;white-space:pre-wrap}.rf-label input{max-width:100%}@media(max-width:720px){.rf-compare{grid-template-columns:1fr}}
 
 #rf-feynman textarea{min-height:110px}#rf-feynman-clock{font-variant-numeric:tabular-nums}#rf-mentor-actions{display:flex;gap:8px;flex-wrap:wrap}
+
+/* Beginner entry: existing academy shell and workshops stay available. */
+.rf-zero-entry{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1.22fr) minmax(220px,.78fr);gap:24px;align-items:center;padding:clamp(19px,3.2vw,42px);margin:0 0 24px;border:1px solid #644636;border-radius:12px;background:#30231e;color:#fff0e4;overflow:hidden}
+.rf-zero-entry:before{content:"";position:absolute;z-index:-1;inset:0;opacity:.25;background-image:repeating-linear-gradient(130deg,transparent 0 18px,#81523c 19px,transparent 20px 38px);mask-image:linear-gradient(90deg,transparent 36%,#000)}
+.rf-zero-entry h1{color:#fff0e4;line-height:1.14;margin:0 0 10px;font-size:clamp(29px,4vw,58px);text-wrap:balance;letter-spacing:-.025em}
+.rf-zero-entry p{color:#efd7c7;max-width:42ch;margin:0 0 18px;font-size:clamp(14px,1.5vw,18px);line-height:1.65}
+.rf-zero-entry a{display:inline-block;color:#392116;background:#ffc09a;border:1px solid #ffc09a;padding:9px 15px;border-radius:7px;text-decoration:none;font-weight:700}.rf-zero-entry a:focus-visible{outline:2px solid #fff0e4;outline-offset:4px}
+.rf-zero-sample{margin:0;background:#241e1b;border:1px solid #805b45;border-radius:8px;box-shadow:0 13px 28px #170f0b70;color:#f9eade;overflow:hidden;padding:0}.rf-zero-sample figcaption{font:700 11px/1.4 ui-monospace,monospace;color:#f5bd9a;padding:8px 12px;border-bottom:1px solid #694b3a}.rf-zero-sample pre{font:13px/1.65 ui-monospace,monospace;padding:12px;margin:0;color:#f9eade;white-space:pre-wrap;background:transparent;border:0}.rf-zero-sample samp{display:block;font:12px/1.4 ui-monospace,monospace;padding:0 12px 12px;color:#bdecc5}
+@media(max-width:780px){.rf-zero-entry{grid-template-columns:1fr;gap:17px}.rf-zero-entry h1{max-width:15ch}.rf-zero-sample{max-width:440px}}

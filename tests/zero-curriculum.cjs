@@ -9,11 +9,12 @@ const temp=fs.mkdtempSync(path.join(os.tmpdir(),"rustforge-zero-"));
 const ids=new Set();
 let solutions=0, starters=0, labs=0;
 try {
-  assert.equal(lessons.length,20);
+  assert.equal(lessons.length,27);
   for(const x of lessons){
     assert(!ids.has(x.id), x.id);
     ids.add(x.id);
-    assert.match(x.docs,/^https:\/\/(doc\.rust-lang\.org|laravel\.com)\//);
+    assert(["doc.rust-lang.org","laravel.com","git-scm.com","docs.docker.com","docs.github.com","opentelemetry.io","kubernetes.io","argo-cd.readthedocs.io"].includes(new URL(x.docs).hostname));
+    assert.equal(x.example?.length,4,x.id);
     assert(x.quiz[1][x.quiz[2]]);
     if(!x.solution){assert(x.steps.length>=3 && x.proof); labs++;continue;}
     const isTest=x.out.startsWith("@tests:");
